@@ -1,0 +1,295 @@
+/* ── Layout ── */
+.container {
+  min-height: 100vh;
+  background: #fdf2f8;
+}
+
+/* ── Header ── */
+.header {
+  background: white;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.backBtn {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: #fdf2f8;
+  color: #f472b6;
+  border: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.backBtn:hover {
+  background: #fce7f3;
+}
+
+.headerTitle {
+  color: #ec4899;
+  font-weight: 600;
+  margin: 0;
+}
+
+.headerSub {
+  color: #f9a8d4;
+  font-size: 0.75rem;
+  margin: 0;
+}
+
+.headerTotal {
+  margin-left: auto;
+  text-align: right;
+}
+
+.totalLabel {
+  color: #f9a8d4;
+  font-size: 0.75rem;
+  display: block;
+}
+
+.totalAmount {
+  color: #ec4899;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+/* ── Expense List ── */
+.list {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-bottom: 8rem;
+}
+
+.card {
+  background: white;
+  border-radius: 1rem;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.cardLeft {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.categoryPill {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 99px;
+  font-weight: 500;
+}
+
+.note {
+  color: #9ca3af;
+  font-size: 0.875rem;
+}
+
+.amount {
+  color: #374151;
+  font-weight: 600;
+}
+
+/* ── Category pill colors ── */
+.food          { background: #ffedd5; color: #f97316; }
+.transport     { background: #dbeafe; color: #3b82f6; }
+.rent          { background: #ede9fe; color: #8b5cf6; }
+.health        { background: #dcfce7; color: #22c55e; }
+.shopping      { background: #fce7f3; color: #ec4899; }
+.entertainment { background: #fef9c3; color: #eab308; }
+.utilities     { background: #f3f4f6; color: #6b7280; }
+.other         { background: #ffe4e6; color: #f43f5e; }
+
+/* ── Empty State ── */
+.emptyState {
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.emptyEmoji {
+  font-size: 3rem;
+  margin-bottom: 0.75rem;
+}
+
+.emptyText {
+  color: #f9a8d4;
+  font-size: 0.875rem;
+}
+
+.emptyHint {
+  color: #fbcfe8;
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+/* ── Loading ── */
+.loadingWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 0;
+  gap: 0.5rem;
+}
+
+.spinner {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  border: 2px solid #f9a8d4;
+  border-top-color: #ec4899;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loadingText {
+  color: #f9a8d4;
+  font-size: 0.875rem;
+}
+
+/* ── FAB ── */
+.fab {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  background: #f472b6;
+  color: white;
+  font-size: 1.5rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(244,114,182,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 20;
+  transition: background 0.2s;
+}
+
+.fab:hover {
+  background: #ec4899;
+}
+
+/* ── Form Backdrop ── */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.2);
+  z-index: 10;
+}
+
+/* ── Bottom Sheet Form ── */
+.form {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  border-radius: 1.5rem 1.5rem 0 0;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.formHandle {
+  width: 2.5rem;
+  height: 0.25rem;
+  background: #fbcfe8;
+  border-radius: 99px;
+  margin: 0 auto 0.5rem;
+}
+
+.formTitle {
+  color: #ec4899;
+  font-weight: 600;
+  text-align: center;
+  margin: 0;
+}
+
+.formLabel {
+  color: #f472b6;
+  font-size: 0.75rem;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.formInput {
+  width: 100%;
+  border: 1.5px solid #fce7f3;
+  border-radius: 1rem;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  color: #374151;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.formInput:focus {
+  border-color: #f9a8d4;
+}
+
+/* ── Category Pills in Form ── */
+.pillGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.pill {
+  padding: 0.25rem 0.75rem;
+  border-radius: 99px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  background: #fdf2f8;
+  color: #f472b6;
+  transition: all 0.15s;
+}
+
+.pillActive {
+  background: #f472b6;
+  color: white;
+}
+
+/* ── Submit Button ── */
+.submitBtn {
+  width: 100%;
+  background: #f472b6;
+  color: white;
+  border: none;
+  border-radius: 1rem;
+  padding: 0.875rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.submitBtn:hover {
+  background: #ec4899;
+}
+
+.submitBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

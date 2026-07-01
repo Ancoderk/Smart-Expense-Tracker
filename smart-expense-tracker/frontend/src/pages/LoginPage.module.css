@@ -1,0 +1,190 @@
+.container {
+  min-height: 100vh;
+  background: #fdf2f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.card {
+  background: white;
+  border-radius: 2rem;
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 4px 24px rgba(244, 114, 182, 0.1);
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.logoEmoji {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.logoTitle {
+  color: #f472b6;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.logoSub {
+  color: #f9a8d4;
+  font-size: 0.875rem;
+  margin: 0.25rem 0 0;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.label {
+  color: #f472b6;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.input {
+  border: 1.5px solid #fce7f3;
+  border-radius: 1rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  color: #374151;
+  outline: none;
+  transition: border-color 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.input:focus {
+  border-color: #f9a8d4;
+}
+
+.inputError {
+  border-color: #fca5a5;
+}
+
+.errorText {
+  color: #ef4444;
+  font-size: 0.75rem;
+  margin: 0;
+}
+
+.globalError {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  color: #dc2626;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.submitBtn {
+  background: #f472b6;
+  color: white;
+  border: none;
+  border-radius: 1rem;
+  padding: 0.875rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  margin-top: 0.5rem;
+}
+
+.submitBtn:hover {
+  background: #ec4899;
+}
+
+.submitBtn:active {
+  transform: scale(0.98);
+}
+
+.submitBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: #9ca3af;
+  font-size: 0.875rem;
+}
+
+.link {
+  color: #f472b6;
+  font-weight: 500;
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 0.875rem;
+  text-decoration: underline;
+}
+
+.passwordWrapper {
+  position: relative;
+}
+
+.passwordToggle {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #f9a8d4;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+/* ── Password Strength Checker ── */
+.strengthBox {
+  background: #fdf2f8;
+  border: 1.5px solid #fce7f3;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.strengthItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  color: #d1d5db;
+  transition: color 0.2s;
+}
+
+.strengthItem.met {
+  color: #86efac;
+}
+
+.strengthDot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: #e5e7eb;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+.strengthItem.met .strengthDot {
+  background: #4ade80;
+}

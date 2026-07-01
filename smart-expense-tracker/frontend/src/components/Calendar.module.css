@@ -1,0 +1,107 @@
+.wrapper {
+  background: white;
+  border-radius: 1.5rem;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+  padding: 1.5rem;
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* ── Header ── */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.navBtn {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: #fdf2f8;
+  color: #f472b6;
+  border: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+}
+
+.navBtn:hover {
+  background: #fce7f3;
+}
+
+.monthTitle {
+  color: #f472b6;
+  font-weight: 600;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* ── Day labels row ── */
+.dayLabels {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-bottom: 0.5rem;
+}
+
+.dayLabel {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #f9a8d4;
+  font-weight: 500;
+  padding: 0.25rem 0;
+}
+
+/* ── Date grid ── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.25rem;
+}
+
+.cell {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dateBtn {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  border: none;
+  font-size: 0.875rem;
+  cursor: pointer;
+  background: transparent;
+  color: #6b7280;
+  transition: all 0.15s;
+}
+
+.dateBtn:hover {
+  background: #fdf2f8;
+  color: #f472b6;
+}
+
+.today {
+  background: #fce7f3;
+  color: #ec4899;
+  font-weight: 600;
+}
+
+.selected {
+  background: #f472b6;
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(244,114,182,0.35);
+}
+
+.selected:hover {
+  background: #ec4899;
+}
